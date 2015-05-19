@@ -4,7 +4,7 @@ This project when it is fully realized will support Complex Text Layout feature 
 
 If you want to collaborate, please introduce yourself below. 
 Also: 
-* subscribe to #scribus and #scribus-dev mailing lists at http://lists.scribus.net/mailman/listinfo/
+* subscribe to #scribus and #scribus-dev [mailing lists](http://lists.scribus.net/mailman/listinfo/).
 * visit us on IRC freenode in #scribus and #scribus-dev (Optional: use the [Webchat Interface](http://wiki.scribus.net/canvas/Special:WebChat)
 * Star ( :star: ) and Watch ( :eyeglasses: ) the ScribusCTL github page
 
