@@ -9,6 +9,6 @@ Also:
 * Star ( :star: ) and Watch ( :eyeglasses: ) the ScribusCTL github page
 
 
-## Introduce Yourself ## 
+## Introduce Yourself 
 * _Name (github nick), a little about you_
 * Andreas Vox (@andreas-vox), vetran Scribus dev. Project lead. 
