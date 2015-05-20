@@ -4,11 +4,11 @@ This project when it is fully realized will support Complex Text Layout feature 
 
 If you want to collaborate, please introduce yourself below. 
 Also: 
-* subscribe to #scribus and #scribus-dev [mailing lists](http://lists.scribus.net/mailman/listinfo/).
+* subscribe to "scribus-dev" mailing list (http://lists.scribus.net/mailman/listinfo/).
 * visit us on IRC freenode in #scribus and #scribus-dev (Optional: use the [Webchat Interface](http://wiki.scribus.net/canvas/Special:WebChat)
 * Star ( :star: ) and Watch ( :eyeglasses: ) the ScribusCTL github page
 
 
 ## Introduce Yourself 
 * _Name (github nick), a little about you_
-* Andreas Vox (@andreas-vox), vetran Scribus dev. Project lead. 
+* Andreas Vox (@andreas-vox), Scribus core developer since 2003. Project lead. 
