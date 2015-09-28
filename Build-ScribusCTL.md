@@ -5,8 +5,10 @@ clone to the local disk, then run cmake, then make
 
 
 ### MacOSX
-Using Homebrew formula 
-
+Several ways to install for OSX.
+For now the easiest is via Homebrew, the OSX Package Manager. 
+1. Install [Homebrew](http://brew.sh/) 
+2. Install ScribusCTL via the custom homebrew formula 
 ``brew install --HEAD https://gist.githubusercontent.com/luzpaz/fb545af64089940f66c7/raw/scribusctl.rb --verbose``
 
 #### Successfully builds:
