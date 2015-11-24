@@ -1,4 +1,5 @@
 ### Scribus CTL Communication logs ###
+* [2015 11 24 : Recommencement of CTL via HOST-Oman & @andreas-vox](http://lists.scribus.net/pipermail/scribus-dev/2015-November/002801.html) 
 * [2015 05 18 : Announcement on the mailing lists](http://permalink.gmane.org/gmane.comp.graphics.scribus.devel/2485)
 
 ### General concepts ###
