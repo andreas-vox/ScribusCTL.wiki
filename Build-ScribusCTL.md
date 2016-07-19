@@ -3,6 +3,29 @@
 ### General 
 clone to the local disk, then run cmake, then make
 
+#### Installation Issues
+cmake requires Qt5 with several libraries. If an error such as the following appears:
+```
+Could not find a package configuration file provided by "Qt5Quick" with any
+  of the following names:
+
+    Qt5QuickConfig.cmake
+    qt5quick-config.cmake
+
+  Add the installation prefix of "Qt5Quick" to CMAKE_PREFIX_PATH or set
+  "Qt5Quick_DIR" to a directory containing one of the above files.  If
+  "Qt5Quick" provides a separate development package or SDK, be sure it has
+  been installed.
+```
+You may need to search for the necessary files and install them. On Ubuntu, this can be done using, for example:
+```
+apt-find search Qt5QuickConfig.cmake
+```
+to find the correct package to install, and then, in this case:
+```
+apt-get install qtdeclarative5-dev
+```
+to install the missing dependency.
 
 ### MacOSX
 Several ways to install for OSX.
