@@ -27,6 +27,9 @@ apt-get install qtdeclarative5-dev
 ```
 to install the missing dependency.
 
+Also, see this article on the scribus wiki for library dependencies:
+https://wiki.scribus.net/canvas/Debian_Ubuntu_Building_From_Source
+
 ### MacOSX
 Several ways to install for OSX.
 For now the easiest is via Homebrew, the OSX Package Manager.  
